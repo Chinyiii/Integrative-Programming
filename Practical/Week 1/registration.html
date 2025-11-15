@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Form</title>
+  <style>
+    fieldset {
+      border: 2px solid #0066CC;
+      padding: 20px;
+      width: 320px;
+      font-family: Arial, sans-serif;
+    }
+    legend {
+      font-weight: bold;
+      font-size: 1.2em;
+      padding: 0 10px;
+    }
+    label {
+      font-weight: bold;
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 4px;
+      margin-top: 2px;
+      box-sizing: border-box;
+    }
+    .buttons {
+      margin-top: 12px;
+    }
+    .buttons input {
+      margin-right: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <fieldset>
+    <legend>Registration Form</legend>
+    <form action="registration.php" method="post">
+      
+      <p>
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name" placeholder="Jane Doe">
+      </p>
+      
+      <p>
+        <label for="mobile">Mobile Phone</label><br>
+        <input type="text" id="mobile" name="mobile" placeholder="0123456789">
+      </p>
+      
+      <p>
+        <label>Gender</label><br>
+        <input type="radio" id="male" name="gender" value="m">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="f" checked>
+        <label for="female">Female</label>
+      </p>
+      
+      <p class="buttons">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+      </p>
+      
+    </form>
+  </fieldset>
+
+</body>
+</html>
